@@ -1,1 +1,2 @@
 # Networking-projects
+In this project I configure Router on stick for inter vlan routing for the internal network. There are three vlan configured. I also configured a gateway router which act as a door to access the outside network. In this gateway router I configured DHCP, NAT, OSPF and static route to the ISP router. In the internal router I configured ACL to restrict VLAN access and OSPF as the routing protocol. 
